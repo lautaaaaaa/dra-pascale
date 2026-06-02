@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dra. Pascale Klinger — Cirujana dentista con láser sin dolor en La Dehesa, Santiago. Blanqueamiento dental, odontología general y preventiva. Primera consulta gratuita." />
+  <meta name="keywords" content="dentista La Dehesa, dentista Santiago, láser dental sin dolor, blanqueamiento dental Santiago, Dra. Pascale Klinger, odontología preventiva" />
+  <meta property="og:title" content="Dra. Pascale Klinger — Dentista con Láser en La Dehesa" />
+  <meta property="og:description" content="Tratamientos con láser sin dolor, blanqueamiento dental y salud bucal sin mitos. Primera consulta gratuita en La Dehesa, Santiago." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#1A2332" />
+
+  <title>Dra. Pascale Klinger · Dentista con Láser — La Dehesa, Santiago</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css?v=20260602b" />
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦷</text></svg>" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════════════════
+       NAV
+       ════════════════════════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" aria-label="Navegación principal">
+    <div class="container">
+      <div class="nav__inner">
+        <!-- Logo -->
+        <a href="#" class="nav__logo" aria-label="Inicio Dra. Pascale Klinger">
+          <span class="nav__logo-name">Dra. Pascale Klinger</span>
+          <span class="nav__logo-sub">Dentista con Láser · Santiago</span>
+        </a>
+
+        <!-- Links -->
+        <ul class="nav__links">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#doctora">La Doctora</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+        </ul>
+
+        <!-- Actions -->
+        <div class="nav__actions">
+          <a href="#booking" class="nav__cta">Agendar Cita</a>
+          <button class="nav__hamburger" aria-label="Menú" aria-expanded="false" id="nav-hamburger">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════════
+       HERO
+       ════════════════════════════════════════════════════════ -->
+  <section class="hero" id="inicio" aria-label="Inicio">
+    <div class="hero__bg">
+      <!-- 📸 REEMPLAZAR: foto de la clínica o retrato profesional de la Dra. Pascale -->
+      <img src="assets/img/hero.jpg"
+           alt="Clínica dental moderna Dra. Pascale Klinger en La Dehesa, Santiago"
+           loading="eager" fetchpriority="high" />
+    </div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
+
+    <!-- 📸 Retrato doctora — posicionada a la derecha -->
+    <div class="hero__portrait" aria-hidden="true">
+      <img src="assets/img/doctor-hero.jpg" alt="" />
+    </div>
+
+    <div class="container">
+      <div class="hero__content">
+
+        <div class="hero__eyebrow">
+          <span class="hero__dot" aria-hidden="true"></span>
+          <span class="hero__eyebrow-text">Cirujana Dentista · La Dehesa · Santiago</span>
+        </div>
+
+        <h1 class="hero__title">
+          Tu próxima<br>
+          <em>dentista favorita</em>
+        </h1>
+
+        <p class="hero__sub">
+          Tratamientos con láser sin dolor, salud bucal sin mitos y el cuidado cercano que tu sonrisa merece. Primera consulta gratuita.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#booking" class="btn btn-primary">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Reservar Consulta Gratuita
+          </a>
+          <a href="https://wa.me/56994386239?text=Hola%2C%20quiero%20reservar%20una%20consulta%20gratuita%20con%20la%20Dra.%20Pascale%20Klinger."
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-ghost">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+              <path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.117 1.534 5.849L0 24l6.335-1.512A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.814 9.814 0 01-5.003-1.373l-.359-.212-3.754.897.934-3.65-.235-.374A9.799 9.799 0 012.182 12C2.182 6.576 6.576 2.182 12 2.182S21.818 6.576 21.818 12 17.424 21.818 12 21.818z"/>
+            </svg>
+            Escribir por WhatsApp
+          </a>
+        </div>
+
+
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       TRUST STRIP
+       ════════════════════════════════════════════════════════ -->
+  <section class="trust-strip" aria-label="Indicadores de confianza">
+    <div class="container">
+      <div class="trust-strip__grid">
+
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__num" data-count-to="1000" data-suffix="+">1.000+</span>
+          <span class="trust-strip__label">Pacientes atendidos</span>
+        </div>
+
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__icon" aria-hidden="true">⚡</span>
+          <span class="trust-strip__label">Tratamientos láser: rápidos y sin dolor</span>
+        </div>
+
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__icon" aria-hidden="true">📺</span>
+          <span class="trust-strip__label">Reportaje en TVN Chile</span>
+        </div>
+
+        <div class="trust-strip__item reveal">
+          <span class="trust-strip__icon" aria-hidden="true">🎓</span>
+          <span class="trust-strip__label">Universidad de los Andes</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       TESTIMONIOS / REVIEWS
+       ════════════════════════════════════════════════════════ -->
+  <section id="testimonios" aria-labelledby="testimonios-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Testimonios</span>
+        <h2 id="testimonios-title">Lo que dicen las pacientes</h2>
+        <p>Lo que dicen quienes ya confiaron en la Dra. Pascale.</p>
+      </div>
+
+      <!-- ⭐ REEMPLAZAR con reseñas reales de pacientes de Google o Instagram -->
+      <div class="reviews__grid">
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__left">
+              <div class="review-avatar" style="background:#4285F4" aria-hidden="true">V</div>
+              <div>
+                <span class="review-card__name">Valentina R.</span>
+                <span class="review-card__date">hace 2 semanas</span>
+              </div>
+            </div>
+            <!-- Google G -->
+            <svg class="google-g" viewBox="0 0 24 24" aria-label="Google review">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">"La Dra. Pascale es increíble. Me hice el blanqueamiento y no dolió absolutamente nada. El láser es magia, lo recomiendo a todo el mundo. ¡Y su energía es contagiosa!"</p>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__left">
+              <div class="review-avatar" style="background:#E91E63" aria-hidden="true">C</div>
+              <div>
+                <span class="review-card__name">Camila F.</span>
+                <span class="review-card__date">hace 1 mes</span>
+              </div>
+            </div>
+            <svg class="google-g" viewBox="0 0 24 24" aria-label="Google review">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">"Tenía mucho miedo al dentista y gracias al tratamiento con láser de la Dra. Pascale lo superé. Por fin encontré una dentista que me explica todo claramente y no juzga. ¡10/10!"</p>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="review-card__header">
+            <div class="review-card__left">
+              <div class="review-avatar" style="background:#FF9800" aria-hidden="true">I</div>
+              <div>
+                <span class="review-card__name">Isadora M.</span>
+                <span class="review-card__date">hace 3 semanas</span>
+              </div>
+            </div>
+            <svg class="google-g" viewBox="0 0 24 24" aria-label="Google review">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">"Llevo 2 años siendo paciente de la Dra. Pascale y no la cambiaría por nada. Traje a mis hijos y también la adoraron. La mejor inversión que hice para la salud de mi familia."</p>
+        </div>
+
+      </div>
+      <!-- /REEMPLAZAR -->
+
+      <!-- Aviso de placeholder — eliminar cuando se agreguen reseñas reales -->
+      <p style="text-align:center; font-size:0.75rem; color:var(--text-mute); margin-top:1.5rem; font-style:italic;">
+        ⚠️ Estos testimonios son de ejemplo.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       BEFORE / AFTER
+       ════════════════════════════════════════════════════════ -->
+  <section class="ba-section" aria-labelledby="ba-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Casos reales</span>
+        <h2 id="ba-title">Antes y después</h2>
+        <p>Desliza para comparar los resultados.</p>
+      </div>
+
+      <div class="ba-grid">
+
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="1" role="img" aria-label="Antes y después de blanqueo dental">
+            <div class="ba-slider__before"><img src="assets/img/blanqueo-antes.jpg" alt="Antes blanqueo" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-1"><img src="assets/img/blanqueo-despues.jpg" alt="Después blanqueo" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-1" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">‹›</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Blanqueo Dental</div>
+        </div>
+
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="2" role="img" aria-label="Antes y después de carillas">
+            <div class="ba-slider__before"><img src="assets/img/carillas-antes.jpg" alt="Antes carillas" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-2"><img src="assets/img/carillas-despues.jpg" alt="Después carillas" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-2" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">‹›</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Carillas de Porcelana</div>
+        </div>
+
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="3" role="img" aria-label="Antes y después de Invisalign">
+            <div class="ba-slider__before"><img src="assets/img/invisalign-antes.jpg" alt="Antes Invisalign" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-3"><img src="assets/img/invisalign-despues.jpg" alt="Después Invisalign" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-3" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">‹›</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Ortodoncia · Invisalign</div>
+        </div>
+
+        <div class="ba-card">
+          <div class="ba-slider" data-slider="4" role="img" aria-label="Antes y después de implante dental">
+            <div class="ba-slider__before"><img src="assets/img/implante-antes.jpg" alt="Antes implante" loading="lazy" /></div>
+            <div class="ba-slider__after" id="ba-after-4"><img src="assets/img/implante-despues.jpg" alt="Después implante" loading="lazy" /></div>
+            <div class="ba-slider__handle" id="ba-handle-4" aria-hidden="true"><div class="ba-slider__btn"><span class="ba-slider__arrow" aria-hidden="true">‹›</span></div></div>
+            <span class="ba-slider__tag ba-slider__tag--before" aria-hidden="true">Antes</span>
+            <span class="ba-slider__tag ba-slider__tag--after" aria-hidden="true">Después</span>
+          </div>
+          <div class="ba-card__label">Implantes Dentales</div>
+        </div>
+
+      </div>
+
+      <p class="ba-note" style="color:rgba(248,248,246,0.75)">⚠️ Estas imágenes son de ejemplo.</p>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       BOOKING — AGENDA ONLINE
+       ════════════════════════════════════════════════════════ -->
+  <section id="booking" aria-labelledby="booking-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Primera consulta gratuita</span>
+        <h2 id="booking-title">Agenda tu cita en segundos</h2>
+        <p>Elegí el día y horario que te convenga. Confirmamos en menos de 24 hs.</p>
+      </div>
+
+      <div class="booking-grid">
+
+        <!-- LEFT: Simulated calendar widget -->
+        <div class="booking-widget reveal" aria-label="Sistema de agenda online">
+
+          <div class="booking-widget-header">
+            <h3>Consulta gratuita con la Dra. Pascale</h3>
+            <p>Selecciona el día y horario disponible</p>
+          </div>
+
+          <!-- Month navigation -->
+          <div class="booking-month">
+            <button class="booking-nav" id="booking-prev" aria-label="Mes anterior" disabled>‹</button>
+            <span class="booking-month-label" id="booking-month-label">Junio 2026</span>
+            <button class="booking-nav" id="booking-next" aria-label="Mes siguiente">›</button>
+          </div>
+
+          <!-- Weekday headers -->
+          <div class="booking-weekdays" aria-hidden="true">
+            <span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span>
+            <span>Vi</span><span>Sá</span><span>Do</span>
+          </div>
+
+          <!-- Calendar grid — JS fills this -->
+          <div class="booking-days" id="booking-days" role="grid" aria-label="Selecciona una fecha disponible"></div>
+
+          <!-- Time slots (hidden until day selected) -->
+          <div class="booking-slots" id="booking-slots" hidden aria-live="polite">
+            <p class="booking-slots-label">Horarios disponibles</p>
+            <div class="booking-slots-grid">
+              <button class="slot" data-time="9:00 AM">9:00 AM</button>
+              <button class="slot" data-time="9:30 AM">9:30 AM</button>
+              <button class="slot slot--busy" disabled aria-label="No disponible">10:00 AM</button>
+              <button class="slot" data-time="10:30 AM">10:30 AM</button>
+              <button class="slot slot--busy" disabled aria-label="No disponible">11:00 AM</button>
+              <button class="slot" data-time="11:30 AM">11:30 AM</button>
+              <button class="slot" data-time="2:00 PM">2:00 PM</button>
+              <button class="slot slot--busy" disabled aria-label="No disponible">2:30 PM</button>
+              <button class="slot" data-time="3:00 PM">3:00 PM</button>
+              <button class="slot" data-time="4:00 PM">4:00 PM</button>
+            </div>
+          </div>
+
+          <!-- Minimal form -->
+          <div class="booking-form-wrap" id="booking-form-wrap" hidden>
+            <form class="booking-form" id="booking-form" novalidate>
+              <input type="text" placeholder="Tu nombre" class="booking-input" required aria-label="Tu nombre" />
+              <input type="tel" placeholder="Tu teléfono o WhatsApp" class="booking-input" required aria-label="Tu teléfono" />
+              <button type="submit" class="btn btn-primary btn-full booking-confirm">
+                Confirmar turno
+              </button>
+            </form>
+          </div>
+
+          <!-- Success state -->
+          <div class="booking-success" id="booking-success" hidden>
+            <div class="booking-success-icon" aria-hidden="true">🕐</div>
+            <p><strong>¡Próximamente disponible!</strong></p>
+            <p class="booking-success-sub">El sistema de agenda online estará activo muy pronto. Por ahora, escribinos por WhatsApp y te respondemos al toque.</p>
+          </div>
+
+          <p class="booking-demo-label" aria-hidden="true">
+            <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Sistema de agenda seguro · Confirmación en menos de 24 hs
+          </p>
+
+        </div>
+
+        <!-- RIGHT: Contact block -->
+        <div class="booking-contact reveal">
+          <div class="booking-contact-inner">
+            <span class="section-kicker">O contáctanos directo</span>
+            <h3>¿Preferís hablar con nosotros?</h3>
+            <p>Respondemos en menos de una hora durante el horario de atención.</p>
+
+            <a href="https://wa.me/56994386239?text=Hola%2C%20quiero%20reservar%20una%20consulta%20gratuita%20con%20la%20Dra.%20Pascale%20Klinger."
+               target="_blank" rel="noopener noreferrer"
+               class="booking-wa-btn"
+               aria-label="Escribir por WhatsApp a la Dra. Pascale">
+              <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.117 1.534 5.849L0 24l6.335-1.512A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.814 9.814 0 01-5.003-1.373l-.359-.212-3.754.897.934-3.65-.235-.374A9.799 9.799 0 012.182 12C2.182 6.576 6.576 2.182 12 2.182S21.818 6.576 21.818 12 17.424 21.818 12 21.818z"/>
+              </svg>
+              Escribir por WhatsApp
+            </a>
+
+            <a href="tel:+56994386239" class="booking-phone-btn" aria-label="Llamar a la Dra. Pascale">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.21 9.69a19.79 19.79 0 01-3.07-8.67A2 2 0 012.11 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.45-.45a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              +56 9 9438 6239
+            </a>
+
+            <div class="booking-info-item">
+              <strong>Consulta inicial</strong>
+              <span>Completamente gratuita · Sin compromiso</span>
+            </div>
+            <div class="booking-info-item">
+              <strong>Tecnología láser</strong>
+              <span>Tratamientos sin dolor y de alta precisión</span>
+            </div>
+            <div class="booking-info-item">
+              <strong>Ubicación premium</strong>
+              <span>Av. La Dehesa 1201, of. 508, Torre Oriente</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       SERVICES
+       ════════════════════════════════════════════════════════ -->
+  <section id="servicios" aria-labelledby="servicios-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">¿En qué te podemos ayudar?</span>
+        <h2 id="servicios-title">Tratamientos a tu medida</h2>
+        <p>Desde odontología preventiva hasta estética dental avanzada, siempre con tecnología láser y un trato cercano.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- 1. Láser (FEATURED) -->
+        <div class="service-card service-card--featured">
+          <div class="service-card__img">
+            <img src="assets/img/service-laser-real.png" alt="Tratamiento dental con láser sin dolor" loading="lazy" />
+            <div class="service-card__badges">
+              <span class="badge badge-laser">⚡ Especialidad principal</span>
+            </div>
+          </div>
+          <div class="service-card__body">
+            <span class="section-kicker">Diferenciador clave</span>
+            <h3 class="service-card__title">Odontología con Láser</h3>
+            <p class="service-card__desc">Tratamientos de alta precisión prácticamente sin dolor. El láser reemplaza el taladro en muchos procedimientos y acelera la cicatrización.</p>
+            <a href="#booking" class="service-card__link">Reservar consulta →</a>
+          </div>
+        </div>
+
+        <!-- 2. Blanqueamiento -->
+        <div class="service-card">
+          <div class="service-card__img">
+            <img src="assets/img/service-blanqueamiento-real.jpg" alt="Blanqueamiento dental profesional" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Blanqueamiento Dental</h3>
+            <p class="service-card__desc">Técnica profesional que ilumina tu sonrisa de forma segura y duradera. Presentado en reportaje especial en TVN Chile.</p>
+            <a href="#booking" class="service-card__link">Reservar consulta →</a>
+          </div>
+        </div>
+
+        <!-- 3. General -->
+        <div class="service-card">
+          <div class="service-card__img">
+            <img src="assets/img/service-general-real.jpg" alt="Odontología general y preventiva" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Odontología General</h3>
+            <p class="service-card__desc">Controles, limpiezas, caries, endodoncias y todo lo que tu boca necesita para estar al 100%. Atención integral y preventiva.</p>
+            <a href="#booking" class="service-card__link">Reservar consulta →</a>
+          </div>
+        </div>
+
+        <!-- 4. Pediátrica -->
+        <div class="service-card">
+          <div class="service-card__img">
+            <img src="assets/img/service-pediatrica-real.jpg" alt="Atención odontológica pediátrica" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Atención Pediátrica</h3>
+            <p class="service-card__desc">Cuidado dental especializado para niños, con un entorno seguro, amigable y sin miedo. Los hábitos correctos desde pequeños.</p>
+            <a href="#booking" class="service-card__link">Reservar consulta →</a>
+          </div>
+        </div>
+
+        <!-- 5. Cursos -->
+        <div class="service-card">
+          <div class="service-card__img service-card__img--placeholder">
+            <span class="service-card__img-placeholder-text">📸 Foto próximamente</span>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Cursos y Formación</h3>
+            <p class="service-card__desc">Programas de educación para profesionales y pacientes. Aprende hábitos reales de higiene y cuidado dental con base científica.</p>
+            <a href="https://linktr.ee/dra.pascaleklinger" target="_blank" rel="noopener noreferrer" class="service-card__link">Ver cursos →</a>
+          </div>
+        </div>
+
+        <!-- 6. Asesorías -->
+        <div class="service-card">
+          <div class="service-card__img service-card__img--placeholder">
+            <span class="service-card__img-placeholder-text">📸 Foto próximamente</span>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Asesorías Online</h3>
+            <p class="service-card__desc">Orientación personalizada en línea para resolver tus dudas sobre salud dental, tratamientos y cuidado en casa. Sin salir de tu hogar.</p>
+            <a href="https://linktr.ee/dra.pascaleklinger" target="_blank" rel="noopener noreferrer" class="service-card__link">Trabajemos juntos →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       ABOUT / DOCTOR
+       ════════════════════════════════════════════════════════ -->
+  <section id="doctora" aria-labelledby="doctora-title">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Image column -->
+        <div class="about__img-wrap reveal">
+          <!-- 📸 REEMPLAZAR: retrato profesional de la Dra. Pascale (no fondo de estudio) -->
+          <img class="about__img"
+               src="assets/img/doctor.jpg"
+               alt="Dra. Pascale Klinger — Cirujana Dentista en La Dehesa, Santiago"
+               loading="lazy" />
+        </div>
+
+        <!-- Content column -->
+        <div class="about__content reveal">
+          <span class="section-kicker">Sobre la doctora</span>
+          <h2 class="about__name" id="doctora-title">Dra. Pascale Klinger</h2>
+          <p class="about__title">Cirujana Dentista · Universidad de los Andes</p>
+
+          <p class="about__bio">
+            Soy la Dra. Pascale y mi misión es simple: demostrarte que ir al dentista no tiene que dar miedo.
+            Me especialicé en odontología con láser porque creo que el dolor innecesario es cosa del pasado.
+            Cuido tu salud bucal con evidencia, tecnología de punta y un trato cálido y sin tecnicismos.
+          </p>
+          <p class="about__bio">
+            Formada en la Universidad de los Andes —referente en odontología en Chile— y con experiencia en el sistema público (Cesfam Luis Ferrada), entiendo las necesidades de todo tipo de pacientes. Desde bebés hasta adultos, desde la primera limpieza hasta el blanqueamiento que salió en TVN.
+          </p>
+          <p class="about__bio">
+            <em>"Tu sonrisa es tu carta de presentación. Te ayudo a sacar tu mejor versión."</em>
+          </p>
+
+
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       MITOS — EDUCATIVO
+       ════════════════════════════════════════════════════════ -->
+  <section class="mitos-section" aria-labelledby="mitos-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Salud sin mitos</span>
+        <h2 id="mitos-title" style="color:var(--text-light)">Creencias que frenan tu salud dental</h2>
+        <p style="color:rgba(248,248,246,0.55)">La Dra. Pascale aclara los mitos más comunes que impiden que las personas cuiden su salud bucal.</p>
+      </div>
+
+      <div class="mitos-grid">
+
+        <div class="mito-card">
+          <div class="mito-card__header">
+            <div class="mito-card__x" aria-label="Mito (falso)">✗</div>
+            <p class="mito-card__myth">"El dentista siempre duele"</p>
+          </div>
+          <div class="mito-card__divider"></div>
+          <div class="mito-card__truth">
+            <div class="mito-card__check" aria-label="Verdad">✓</div>
+            <p class="mito-card__truth-text">
+              <strong>La realidad:</strong> Con tecnología láser de última generación, la mayoría de los tratamientos son prácticamente indoloros. El láser trabaja con luz, no con vibración mecánica.
+            </p>
+          </div>
+        </div>
+
+        <div class="mito-card">
+          <div class="mito-card__header">
+            <div class="mito-card__x" aria-label="Mito (falso)">✗</div>
+            <p class="mito-card__myth">"El blanqueamiento daña el esmalte"</p>
+          </div>
+          <div class="mito-card__divider"></div>
+          <div class="mito-card__truth">
+            <div class="mito-card__check" aria-label="Verdad">✓</div>
+            <p class="mito-card__truth-text">
+              <strong>La realidad:</strong> Un blanqueamiento profesional correctamente aplicado no daña el esmalte. La concentración del gel y la técnica son todo. En casa mal hecho, sí puede dañar.
+            </p>
+          </div>
+        </div>
+
+        <div class="mito-card">
+          <div class="mito-card__header">
+            <div class="mito-card__x" aria-label="Mito (falso)">✗</div>
+            <p class="mito-card__myth">"Solo hay que ir cuando duele"</p>
+          </div>
+          <div class="mito-card__divider"></div>
+          <div class="mito-card__truth">
+            <div class="mito-card__check" aria-label="Verdad">✓</div>
+            <p class="mito-card__truth-text">
+              <strong>La realidad:</strong> Para cuando duele, el daño ya existe y es mayor. Los controles regulares detectan caries incipientes en etapas tempranas, ahorrando tiempo, dinero y molestias.
+            </p>
+          </div>
+        </div>
+
+        <div class="mito-card">
+          <div class="mito-card__header">
+            <div class="mito-card__x" aria-label="Mito (falso)">✗</div>
+            <p class="mito-card__myth">"Los niños no necesitan dentista"</p>
+          </div>
+          <div class="mito-card__divider"></div>
+          <div class="mito-card__truth">
+            <div class="mito-card__check" aria-label="Verdad">✓</div>
+            <p class="mito-card__truth-text">
+              <strong>La realidad:</strong> Los dientes de leche son fundamentales para el desarrollo maxilofacial. La primera visita debe ser a los 12 meses para crear buenos hábitos desde el principio.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       FAQ
+       ════════════════════════════════════════════════════════ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Preguntas frecuentes</span>
+        <h2 id="faq-title">Todo lo que querías saber</h2>
+        <p>Las dudas más comunes antes de agendar una cita.</p>
+      </div>
+
+      <details class="faq-item reveal" open>
+        <summary>
+          ¿Los tratamientos con láser duelen?
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </summary>
+        <p class="faq-item__body">
+          No. La tecnología láser trabaja con luz precisa en lugar de vibración mecánica, lo que elimina la mayor parte de las molestias asociadas al taladro. La mayoría de los procedimientos se realizan sin anestesia o con una anestesia mínima. Es uno de los mayores avances en comodidad para el paciente.
+        </p>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          ¿Qué incluye la primera consulta gratuita?
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </summary>
+        <p class="faq-item__body">
+          La primera consulta incluye revisión odontológica completa, fotografías digitales de tu boca, evaluación de encías y tejidos blandos, un diagnóstico detallado y un plan de tratamiento personalizado. Todo sin costo y sin compromiso. El objetivo es conocerte y entender qué necesita tu salud bucal.
+        </p>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          ¿Atienden niños?
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </summary>
+        <p class="faq-item__body">
+          Sí, la Dra. Pascale tiene experiencia en atención pediátrica y trabaja con niños de todas las edades, desde la primera erupción dental. El ambiente es amigable y pensado para que los más pequeños tengan una experiencia positiva con el dentista desde el principio.
+        </p>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          ¿Cómo puedo agendar una cita?
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </summary>
+        <p class="faq-item__body">
+          Puedes agendar directamente en esta página usando el calendario de arriba, por WhatsApp al +56 9 9438 6239, o por teléfono. También puedes escribir a klingerpascale@gmail.com. Respondemos en menos de 24 horas. La primera consulta es completamente gratuita.
+        </p>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          ¿Dónde está la clínica?
+          <span class="faq-item__icon" aria-hidden="true">+</span>
+        </summary>
+        <p class="faq-item__body">
+          Nos encontramos en Av. La Dehesa 1201, Oficina 508, Torre Oriente, en la comuna de Lo Barnechea, Santiago. Es un sector de fácil acceso con estacionamiento disponible en el edificio. Puedes ver el mapa y cómo llegar en la sección de ubicación más abajo.
+        </p>
+      </details>
+
+      <div class="faq-cta reveal">
+        <p>¿Tienes otra consulta? Escríbenos directamente.</p>
+        <a href="https://wa.me/56994386239?text=Hola%2C%20tengo%20una%20pregunta%20para%20la%20Dra.%20Pascale."
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn-primary">
+          Escribir por WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       LOCATION
+       ════════════════════════════════════════════════════════ -->
+  <section id="ubicacion" aria-labelledby="ubicacion-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">Cómo llegamos</span>
+        <h2 id="ubicacion-title">Ubicación</h2>
+        <p>En plena La Dehesa, Santiago — sector premium con fácil acceso.</p>
+      </div>
+
+      <div class="locations-grid reveal">
+
+        <div class="location-info">
+          <h3>Clínica Dra. Pascale Klinger</h3>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">📍</span>
+            <div>
+              <strong>Dirección</strong>
+              Av. La Dehesa 1201, Oficina 508<br>Torre Oriente, Lo Barnechea<br>Santiago, Chile
+            </div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">📞</span>
+            <div>
+              <strong>Teléfono</strong>
+              <a href="tel:+56994386239" style="color:var(--gold-dark)">+56 9 9438 6239</a>
+            </div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:klingerpascale@gmail.com" style="color:var(--gold-dark)">klingerpascale@gmail.com</a>
+            </div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">🕐</span>
+            <div>
+              <strong>Horarios</strong>
+              Lunes a Viernes · Horario a confirmar al agendar
+            </div>
+          </div>
+          <div class="location-detail">
+            <span class="location-detail__icon" aria-hidden="true">🚗</span>
+            <div>
+              <strong>Estacionamiento</strong>
+              Disponible en el edificio Torre Oriente
+            </div>
+          </div>
+
+          <div style="margin-top:1.75rem">
+            <a href="#booking" class="btn btn-primary" style="display:inline-flex">
+              Reservar consulta gratuita
+            </a>
+          </div>
+        </div>
+
+        <div class="map-wrap reveal">
+          <iframe
+            title="Ubicación Dra. Pascale Klinger — La Dehesa, Santiago"
+            src="https://maps.google.com/maps?q=Av.+La+Dehesa+1201%2C+Lo+Barnechea%2C+Santiago%2C+Chile&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Mapa con la ubicación de la clínica dental">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════════════════════ -->
+  <footer class="footer" aria-label="Pie de página">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <span class="footer__logo">Dra. Pascale Klinger</span>
+          <span class="footer__logo-sub">Dentista con Láser · Santiago</span>
+          <p>Odontología con láser sin dolor, salud sin mitos y el cuidado cercano que tu sonrisa merece. La Dehesa, Santiago.</p>
+        </div>
+
+        <div>
+          <span class="footer__col-title">Servicios</span>
+          <ul class="footer__col-links">
+            <li><a href="#servicios">Odontología con Láser</a></li>
+            <li><a href="#servicios">Blanqueamiento Dental</a></li>
+            <li><a href="#servicios">Odontología General</a></li>
+            <li><a href="#servicios">Atención Pediátrica</a></li>
+            <li><a href="https://linktr.ee/dra.pascaleklinger" target="_blank" rel="noopener noreferrer">Cursos y Asesorías</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="footer__col-title">Clínica</span>
+          <ul class="footer__col-links">
+            <li><a href="#doctora">Sobre la Doctora</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="footer__col-title">Contacto</span>
+          <ul class="footer__col-links">
+            <li>
+              <a href="https://wa.me/56994386239?text=Hola%2C%20quiero%20reservar%20una%20consulta%20gratuita."
+                 target="_blank" rel="noopener noreferrer">
+                WhatsApp: +56 9 9438 6239
+              </a>
+            </li>
+            <li><a href="mailto:klingerpascale@gmail.com">klingerpascale@gmail.com</a></li>
+            <li><a href="#ubicacion">Av. La Dehesa 1201, of. 508</a></li>
+            <li><a href="#booking">Agendar consulta gratuita</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026 Dra. Pascale Klinger · Cirujana Dentista · Santiago, Chile</p>
+        <div class="footer__socials">
+          <a href="https://www.instagram.com/dra.pascaleklinger/"
+             target="_blank" rel="noopener noreferrer"
+             class="footer__social"
+             aria-label="Instagram de la Dra. Pascale">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61573119849664"
+             target="_blank" rel="noopener noreferrer"
+             class="footer__social"
+             aria-label="Facebook de la Dra. Pascale">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/pascale-klinger-3a04972aa/"
+             target="_blank" rel="noopener noreferrer"
+             class="footer__social"
+             aria-label="LinkedIn de la Dra. Pascale">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════════════════════════════
+       WHATSAPP FLOATING BUTTON
+       ════════════════════════════════════════════════════════ -->
+  <a href="https://wa.me/56994386239?text=Hola%2C%20quiero%20reservar%20una%20consulta%20gratuita%20con%20la%20Dra.%20Pascale%20Klinger."
+     target="_blank" rel="noopener noreferrer"
+     class="wa-float"
+     id="wa-float"
+     aria-label="Agendar por WhatsApp con la Dra. Pascale">
+    <svg class="wa-float__icon" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.117 1.534 5.849L0 24l6.335-1.512A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.814 9.814 0 01-5.003-1.373l-.359-.212-3.754.897.934-3.65-.235-.374A9.799 9.799 0 012.182 12C2.182 6.576 6.576 2.182 12 2.182S21.818 6.576 21.818 12 17.424 21.818 12 21.818z"/>
+    </svg>
+    <span class="wa-float__text">¿Hablamos?</span>
+  </a>
+
+  <!-- ════════════════════════════════════════════════════════
+       SCRIPTS (IIFE pattern — no ES modules)
+       ════════════════════════════════════════════════════════ -->
+  <script defer src="lib/gsap.min.js"></script>
+  <script defer src="lib/ScrollTrigger.min.js"></script>
+  <script defer src="main.js?v=20260602"></script>
+
+</body>
+</html>

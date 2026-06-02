@@ -1,0 +1,101 @@
+{
+  "before1": {
+    "src": "assets/img/before1.jpg",
+    "title": "Get Your Loose Tooth Examined As Soon As Possible",
+    "creator": "everetteearls",
+    "creator_url": "https://www.flickr.com/photos/160995989@N02",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/160995989@N02/44863978862",
+    "source": "flickr"
+  },
+  "after1": {
+    "src": "assets/img/after1.jpg",
+    "title": "When Dental Mishaps Occur",
+    "creator": "Ashu8210",
+    "creator_url": "https://commons.wikimedia.org/w/index.php?title=User:Ashu8210&action=edit&redlink=1",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=133928155",
+    "source": "wikimedia"
+  },
+  "service-blanqueamiento": {
+    "src": "assets/img/service-blanqueamiento.jpg",
+    "title": "HiSmile Teeth Whitening Kit",
+    "creator": "electricteeth",
+    "creator_url": "https://www.flickr.com/photos/156498286@N05",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/156498286@N05/47971971137",
+    "source": "flickr"
+  },
+  "hero": {
+    "src": "assets/img/hero.jpg",
+    "title": "USS Missouri - Dental Office",
+    "creator": "jdnx",
+    "creator_url": "https://www.flickr.com/photos/21442511@N08",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/21442511@N08/6180129815",
+    "source": "flickr"
+  },
+  "doctor": {
+    "src": "assets/img/doctor.jpg",
+    "title": "Vintage Ad #814: The Mentha Dental Lady Still Smiles",
+    "creator": "jbcurio",
+    "creator_url": "https://www.flickr.com/photos/69131582@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/69131582@N00/3529346192",
+    "source": "flickr"
+  },
+  "service-laser": {
+    "src": "assets/img/service-laser.jpg",
+    "title": "'American Dental Clinic'",
+    "creator": "podoboq",
+    "creator_url": "https://www.flickr.com/photos/25583140@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/25583140@N00/10256475776",
+    "source": "flickr"
+  },
+  "service-general": {
+    "src": "assets/img/service-general.jpg",
+    "title": "MEDFLAG 09 Swaziland 090805-F-8133W171",
+    "creator": "US Army Africa",
+    "creator_url": "https://www.flickr.com/photos/36281822@N08",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/36281822@N08/3811261614",
+    "source": "flickr"
+  },
+  "service-pediatric": {
+    "src": "assets/img/service-pediatric.jpg",
+    "title": "CP22 - Comfort Visits Orphanage in Puerto Cortes",
+    "creator": "NavyMedicine",
+    "creator_url": "https://www.flickr.com/photos/61270229@N05",
+    "license": "pdm",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/61270229@N05/52483817402",
+    "source": "flickr"
+  },
+  "about": {
+    "src": "assets/img/about.jpg",
+    "title": "Schein Crusader 2",
+    "creator": "Kitmondo.com",
+    "creator_url": "https://www.flickr.com/photos/129143611@N03",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/129143611@N03/15957730256",
+    "source": "flickr"
+  }
+}
